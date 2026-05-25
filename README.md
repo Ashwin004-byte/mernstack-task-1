@@ -18,3 +18,6 @@
 
 ### Outcome
 Successfully completed MERN stack project initialization and environment setup.
+
+## Learning Notes
+This task helped me understand React project setup, GitHub workflow, and development environment configuration.
